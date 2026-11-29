@@ -1,0 +1,18 @@
+{
+  "name": "RED BOUNCE: 500 OVERDRIVE",
+  "short_name": "Red Bounce",
+  "description": "500-level arcade 2D physics platformer across 10 themed worlds with boss battles, unlockable skins, and daily challenges.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b101c",
+  "theme_color": "#FF2E4C",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
